@@ -2,7 +2,7 @@
 
 PictureStudio is a native Windows x64 raster and vector graphics editor written in C++20. It supports layered image editing, drawing and painting, vector paths and shapes, text, selections and masks, image transformations, filters, pixel and pattern cleaning, image comparison and forensic analysis, metadata editing, and image import and export. Dedicated workflows support selected high-precision RGBA16, CMYK and scientific image formats. The user interface is in English.
 
-The software isn't fully developed. You can extend it to your needs and preferences. Have fun!
+The software isn't fully developed and may have bugs or inconsistencies. You can extend it to your needs and preferences. Have fun!
 
 <p align="center">
   <img src="SCREENSHOT_bformless_PICTURESTUDIO.png"
