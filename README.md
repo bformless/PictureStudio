@@ -11,6 +11,7 @@ The software isn't fully developed and may have bugs or inconsistencies. You can
        width="100%">
 </p>
 
+
 ## Features
 
 - **Raster editing:** layered painting, erasing, cloning, smudging, color picking, selections, masks, cropping, resampling, numeric transforms, filters and undo/redo.
@@ -22,6 +23,7 @@ The software isn't fully developed and may have bugs or inconsistencies. You can
 - **Precision and scientific workflows:** the main editor uses straight ARGB8; separate native workflows support selected RGBA16, float32 RGB(A), CMYK(A), TIFF/BigTIFF and scientific monochrome inputs (including supported FITS, NumPy, PFM, RAW and single-channel EXR). Native CMYK layered editing is limited to 8-bit channels and 8 million pixels. Scientific display stretches are for inspection, not physical calibration.
 - **Color and file handling:** ICC assignment/conversion in the native CMYK workspace, proof previews, editable project files, composite export, PNG optimization comparisons, managed text metadata and XMP companions. Additional codecs depend on the installed Windows components. Metadata editing is not comprehensive privacy sanitization.
 - **Workspace:** up to eight document tabs per window, independent editor processes, guides, grid snapping, zoom and dockable editing panels.
+
 
 ## Supported Image and Graphics Formats
 
@@ -48,12 +50,14 @@ Dedicated workflows support selected high-precision, CMYK and scientific image f
 
 Format support is subject to codec availability, supported format variants, channel layouts, compression methods, dimensions and memory limits. Not all listed formats support both import and export. Full animation editing and arbitrary metadata preservation are not supported.
 
+
 ## Quick help
 
 1. Open an image with **Ctrl+O** and save a separate editable `.cera` project with **Ctrl+Shift+S** before editing. Ctrl+S can replace a writable single-frame source after confirmation.
 2. Select the appropriate raster or vector layer, choose a tool and check the layer lock, visibility, mask and selection if editing has no effect.
 3. For cleanup, open the desired Cleaner, analyze the preview and inspect the findings before applying. Apply commits an undoable edit; cancel discards pending changes.
 4. Save the editable project and use **Ctrl+Shift+R** to preview and export a flattened image. Press **F1** for the searchable built-in guide and menu index.
+
 
 ### Keyboard shortcuts
 
@@ -86,6 +90,7 @@ Format support is subject to codec availability, supported format variants, chan
 
 While transforming, Shift locks the aspect ratio and Alt bypasses snapping. In selection tools, Shift adds, Ctrl subtracts and Ctrl+Shift intersects. Shortcuts depend on the active workspace and keyboard focus.
 
+
 ## Compilation
 
 Use a Windows x64 C++20 toolchain with the appropriate Windows SDK or MinGW-w64 headers, libraries and resource compiler. Run the following commands from the `src` directory. Compile all 17 C++ translation units and link the Windows resource containing the application icon and version information.
@@ -96,14 +101,12 @@ Use a Windows x64 C++20 toolchain with the appropriate Windows SDK or MinGW-w64 
 rc /nologo /fo icon.res PictureStudioIcon.rc
 cl /nologo /std:c++20 /EHsc /O2 /utf-8 /DUNICODE /D_UNICODE *.cpp icon.res /Fe:PictureStudio.exe /link /SUBSYSTEM:WINDOWS comdlg32.lib comctl32.lib ole32.lib oleaut32.lib windowscodecs.lib uuid.lib gdi32.lib user32.lib shell32.lib mscms.lib dwrite.lib psapi.lib advapi32.lib
 ```
-
 ### Clang (clang-cl, x64 Native Tools Command Prompt)
 
 ```bat
 rc /nologo /fo icon.res PictureStudioIcon.rc
 clang-cl /std:c++20 /EHsc /O2 /utf-8 /DUNICODE /D_UNICODE *.cpp icon.res /Fe:PictureStudio.exe /link /SUBSYSTEM:WINDOWS comdlg32.lib comctl32.lib ole32.lib oleaut32.lib windowscodecs.lib uuid.lib gdi32.lib user32.lib shell32.lib mscms.lib dwrite.lib psapi.lib advapi32.lib
 ```
-
 ### GCC (MinGW-w64 x64, Bash)
 
 ```bash
@@ -114,6 +117,7 @@ x86_64-w64-mingw32-g++ -std=c++20 -O2 -DUNICODE -D_UNICODE -municode -mwindows *
 The commands are derived from the original Windows build configuration. Builds with these three standalone toolchains have not been verified.
 
 You can use the precompiled EXE in Releases. Compiled and linked with Visual Studio 2026.
+
 
 ##
 ## Support the Developer and Future Projects
