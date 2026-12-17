@@ -23,6 +23,31 @@ The software isn't fully developed and may have bugs or inconsistencies. You can
 - **Color and file handling:** ICC assignment/conversion in the native CMYK workspace, proof previews, editable project files, composite export, PNG optimization comparisons, managed text metadata and XMP companions. Additional codecs depend on the installed Windows components. Metadata editing is not comprehensive privacy sanitization.
 - **Workspace:** up to eight document tabs per window, independent editor processes, guides, grid snapping, zoom and dockable editing panels.
 
+## Supported Image and Graphics Formats
+
+| Category | Formats |
+| --- | --- |
+| Standard raster graphics | PNG, APNG (limited), JPEG, BMP, TIFF, GIF, ICO |
+| Additional raster graphics | QOI, TGA, PBM, PGM, PPM, PNM, PAM, GIMP PAT |
+| Extended and high-precision imaging | TIFF, BigTIFF, RGBA16, float32 RGB(A), CMYK(A), BPSR |
+| Scientific imaging | FITS, compressed FITS, NumPy NPY/NPZ, PFM, headerless RAW, single-channel OpenEXR, BPSM |
+| Vector graphics | SVG 1.1 (vector-only export) |
+| Additional codec-dependent formats | WebP, AVIF, HEIF, HEIC, JPEG XR, HD Photo, DDS |
+| Camera RAW formats (codec-dependent) | DNG, ARW, NEF, CR2, CR3, RAF, ORF, RW2 |
+| Editable project formats | CERA, CERAINK, BPSL, legacy PF20 |
+| Brush and pattern formats | GBR, VBR, GIH, PAT |
+| Resource libraries | CSY, COS, CSP |
+
+### Standard raster export
+
+PNG, JPEG, BMP, TIFF, static GIF, ICO, PBM, PGM, PPM, PNM, PAM, QOI, TGA and PAT.
+
+Additional export formats are discovered dynamically through installed Windows Imaging Component (WIC) encoders.
+
+Dedicated workflows support selected high-precision, CMYK and scientific image formats. The main editor uses straight ARGB8, while specialized workflows preserve supported native sample representations.
+
+Format support is subject to codec availability, supported format variants, channel layouts, compression methods, dimensions and memory limits. Not all listed formats support both import and export. Full animation editing and arbitrary metadata preservation are not supported.
+
 ## Quick help
 
 1. Open an image with **Ctrl+O** and save a separate editable `.cera` project with **Ctrl+Shift+S** before editing. Ctrl+S can replace a writable single-frame source after confirmation.
