@@ -4,6 +4,12 @@ PictureStudio is a native Windows x64 raster and vector graphics editor written 
 
 The software isn't fully developed. You can extend it to your needs and preferences. Have fun!
 
+<p align="center">
+  <img src="SCREENSHOT_bformless_PICTURESTUDIO.png"
+       alt="bformless PictureStudio 0.9.99"
+       width="25%">
+</p>
+
 ## Features
 
 - **Raster editing:** layered painting, erasing, cloning, smudging, color picking, selections, masks, cropping, resampling, numeric transforms, filters and undo/redo.
