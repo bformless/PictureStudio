@@ -88,6 +88,8 @@ x86_64-w64-mingw32-g++ -std=c++20 -O2 -DUNICODE -D_UNICODE -municode -mwindows *
 
 The commands are derived from the original Windows build configuration. Builds with these three standalone toolchains have not been verified.
 
+You can use the precompiled EXE in Releases. Compiled and linked with Visual Studio 2026.
+
 ##
 ## Support the Developer and Future Projects
 
