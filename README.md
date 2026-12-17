@@ -7,7 +7,7 @@ The software isn't fully developed. You can extend it to your needs and preferen
 <p align="center">
   <img src="SCREENSHOT_bformless_PICTURESTUDIO.png"
        alt="bformless PictureStudio 0.9.99"
-       width="25%">
+       width="100%">
 </p>
 
 ## Features
